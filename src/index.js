@@ -1,10 +1,10 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-import BillCalculator from "./BillCalculator";
+import CalculatorTabs from "./CalculatorTabs";
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
   <React.StrictMode>
-    <BillCalculator />
+    <CalculatorTabs />
   </React.StrictMode>
 );
